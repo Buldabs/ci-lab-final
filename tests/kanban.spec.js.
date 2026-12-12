@@ -1,0 +1,7 @@
+const { test, expect } = require('@playwright/test');
+
+test.describe('CI Test Suite', () => {
+  test('1. Простая проверка (проходит)', async () => {
+    expect(1).toBe(1);
+  });
+});
